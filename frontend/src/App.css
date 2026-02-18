@@ -1,0 +1,156 @@
+
+
+#application {
+  position: relative;
+  padding: 2rem;
+  font-family: sans-serif;
+  /* max-width: 520px; */
+  min-width: 400px;
+  margin: 0 auto;
+  transition: padding-right 0.5s ease;
+  padding-right: 0;
+}
+
+h1 {
+  padding-bottom: 2rem;
+  font-size: 3rem;
+  text-align: center;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Word Buttons */
+
+.word-container {
+  display: flex;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.word-container .word-button{
+flex: 1;
+padding: 0.6rem;
+border-radius: 8px;
+border: 1px solid #ccc;
+cursor: pointer;
+font-weight: 400;
+opacity: 1;
+}
+
+.word-container .word-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.word-container .word-button.locked {
+  background-color: forestgreen;
+  color: white;
+  font-weight: 700;
+}
+  
+
+/* Password Row */
+
+.password-container {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.password-container .copy-button {
+  padding: 0.6rem 0.8rem;
+}
+
+.password-container .copy-button:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+.password-container .password-text {
+  flex: 1;
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+
+/* Main Buttons */
+
+.button-container {
+  margin-top: 1rem;
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.button-container .generate-button,
+.button-container .clear-button {
+    padding: 0.6rem 1rem;
+}
+
+/* Sidebar */
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 250px;
+  height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  background-color: #f5f5f5;
+  padding: 1rem;
+  border-left: 1px solid #ccc;
+
+  transform: translateX(100%);
+  transition: transform 0.5s ease;
+  z-index: 1000;
+}
+
+.sidebar.open {
+  transform: translateX(0);
+}
+
+.sidebar-toggle-button {
+  position: fixed;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+
+  width: 36px;
+  height: 64px;
+  border-radius: 8px 0 0 8px;
+  border: 1px solid #ccc;
+
+  background: white;
+  cursor: pointer;
+  z-index: 1001;
+
+  transition: right 0.5s ease;
+}
+
+.sidebar-toggle-button.open {
+  right: 250px;
+}
+
+#application.sidebar-open {
+  padding-right: 325px;
+  transition: padding-right 0.5s ease;
+}
+
+/* Modals */
+
+.modal .btn:disabled,
+.modal button:disabled {
+  pointer-events: auto;  
+  cursor: not-allowed;
+  opacity: 0.5;          
+}
+
