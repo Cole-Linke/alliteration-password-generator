@@ -11,7 +11,7 @@ You can lock words you like, include words you want know you want to use, and op
 - Python
 - Node.js + npm
 
-## Run Locally
+## User Guide (Local Setup)
 ```bash
 git clone https://github.com/Cole-Linke/alliteration-password-generator.git
 cd alliteration-password-generator
